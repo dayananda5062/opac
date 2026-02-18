@@ -1,0 +1,2535 @@
+OpacMainUserBlock
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!---<h6 style="color: #053d53;"> Dayananda D | +91 9880048250 | dayananda5062@gmail.com </h6></a> --->
+  </head>
+   
+
+
+<style>
+
+
+//Add placeholder to search box: "Search the catalog"
+$( ".transl1" ).attr( "placeholder", "Search for library items" );
+
+
+/*Removes the cart icon, label, menu, and the links in the OPAC search results and bib records*/
+.addtocart, #carticon, #cartlabel, #cartmenulink {
+	display: none;
+}
+ 
+
+html, body, {
+    position:fixed;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+</style>
+<CENTER>  
+<h2 style="color:#086a91;"><b> WELCOME </h2></b></style> 
+<hr class="new1">
+<!---start slideshow-->
+
+<br>
+
+  <h4 style="color: #053d53; text-align: center; font-style: italic;"> <strong> We want that education by which character is formed, strength of mind is increased, the intellect is expanded, and by which one can stand on one's own feet-<mark> Swami Vivekananda </mark> </strong> </h4>
+
+</body>
+  
+<br>
+<br>
+
+
+
+
+<center>
+
+<!---new arrival--->
+
+
+<!-- checking -->
+
+<!---<h3 style="text-align:center;background:#BFE0EF; border-bottom:1px solid #053d53;color:#086a91;"><b> NEW ARRIVALS </h3></b></style> -->
+<center>
+
+
+
+<!---- Imp Notice
+<body>
+ 
+
+<div class="container mt-3">
+  
+  <div class="mt-4 p-5 bg-info text-white rounded">
+ 
+<h1 style="color:#053d53;"><b>
+   STUDENT E-NOTICE BOARD </h1> 
+    <H3 style="color:ghostwhite"> Students are requested to visit the Library to avail Library facilities  </H3> 
+
+ 
+  </div> 
+</div>
+
+</body> --->
+
+
+
+<!---- Imp Notice--->
+<br>
+
+ 
+     <h3 style="text-align:center;  color:#086a91;"><b><i class="fa fa-book me-3"></i> NEW ARRIVALS</h3>
+<hr class="new1">
+<!--- testing loader-->
+  
+  
+ 
+
+
+
+<!--- testing loader ends-->
+
+ 
+ 
+<!-- loading styles  -->
+<style>
+.loader {
+  border: 10px solid white;
+  border-radius: 50%;
+  border-top: 10px solid #053d53;
+ border-bottom: 10px solid #053d53;
+  width: 60px;
+  height: 60px;
+  -webkit-animation: spin 2s linear infinite; /* Safari */
+  animation: spin 2s linear infinite;
+}
+
+@-webkit-keyframes spin {
+  0% { -webkit-transform: rotate(0deg); }
+  100% { -webkit-transform: rotate(360deg); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+</style>  </center>
+
+
+    <h4 font color="#086a91"><p><span id="coverflow"><div class="loader"></div> </span></center>
+</h4>
+<br>
+<br>
+
+
+
+<head>
+<link rel="stylesheet" href="css/flipster.min.css">
+</head>
+
+<body>
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="dist/jquery.flipster.min.js"></script>
+</body>
+</center>
+<center>
+
+<!-- Debut du carrousel -->
+<div class='carrouselFrame'>
+    <div class="loadingDiv"></div>
+    <div id="New_Arrivals" class='carrousel'>
+        <a id="left-but" class='left carousel-control'>‹</a>
+        <a id="right-but" class='right carousel-control'>›</a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4215"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4215" title="Vikram Sarabhai, a life" alt="Vikram Sarabhai, a life"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4216"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4216" title="Open" alt="Open"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4218"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4218" title="Project Hail Mary" alt="Project Hail Mary"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4219"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4219" title="IWoz" alt="IWoz"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4221"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4221" title="Putin's people" alt="Putin's people"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4222"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4222" title="Blood and oil" alt="Blood and oil"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=3710"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=3710" title="Business research methods" alt="Business research methods"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4224"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4224" title="Marketing research" alt="Marketing research"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4226"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4226" title="Preparing for your interview" alt="Preparing for your interview"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4229"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4229" title="Improving employee performance" alt="Improving employee performance"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4231"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4231" title=" Brand management / The Indian Context" alt=" Brand management / The Indian Context"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4233"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4233" title="Mummadi Sri Krishnaraja Mahipala Vamsha Ratnakara" alt="Mummadi Sri Krishnaraja Mahipala Vamsha Ratnakara"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4235"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4235" title="Stalingrad" alt="Stalingrad"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4236"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4236" title="The emergent mind" alt="The emergent mind"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4237"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4237" title="Just for fun" alt="Just for fun"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4238"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4238" title="Eat that frog!" alt="Eat that frog!"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4239"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4239" title="The Tanishq story" alt="The Tanishq story"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4240"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4240" title="Stocks to riches" alt="Stocks to riches"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4241"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4241" title="Lords of finance" alt="Lords of finance"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4243"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4243" title="Solve It! : The Mindset and Tools of Smart Problem Solvers" alt="Solve It! : The Mindset and Tools of Smart Problem Solvers"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4244"><img class="cloudcarousel" src="https://images-na.ssl-images-amazon.com/images/P/1556524196.01.MZZZZZZZ.jpg" title="Engineering the city" alt="Engineering the city"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4245"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4245" title="How infrastructure works" alt="How infrastructure works"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4246"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4246" title="The Indian Stock Market Simplified" alt="The Indian Stock Market Simplified"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4247"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4247" title="Let's Talk Money" alt="Let's Talk Money"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4248"><img class="cloudcarousel" src="https://images-na.ssl-images-amazon.com/images/P/0670095303.01.MZZZZZZZ.jpg" title="Diamonds in the dust" alt="Diamonds in the dust"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4249"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4249" title="VALUE INVESTING & BEHAVIORAL FINANCE" alt="VALUE INVESTING & BEHAVIORAL FINANCE"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4250"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4250" title="Principles of Macroeconomics  7Ed" alt="Principles of Macroeconomics  7Ed"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4251"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4251" title="SKY HIGH : the indigo story" alt="SKY HIGH : the indigo story"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4252"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4252" title="RISE OF ASIAN PAINTS" alt="RISE OF ASIAN PAINTS"/></a>
+        
+        <a href="/cgi-bin/koha/opac-detail.pl?biblionumber=4253"><img class="cloudcarousel" src="/cgi-bin/koha/opac-image.pl?thumbnail=1&biblionumber=4253" title="Security analysis and portfolio management" alt="Security analysis and portfolio management"/></a>
+        
+        <div class="carousel-caption">
+            <p id="title-text"></p>
+        </div>
+    </div>
+</div>
+
+<style>
+
+
+
+.carrouselFrame {
+    background: #DDDDDD;
+    border-radius: 8px;
+    margin: 1em 0;
+    overflow: hidden;
+    padding: 1em 0;
+    position: relative;
+}
+
+.carrousel
+{
+    height : 300px;
+}
+
+.loadingDiv
+{
+    background : white;
+    position : absolute;
+    height : 100%;
+    width : 100%;
+    z-index : 2000;
+    top : 0;
+}
+#title-text{
+    color : ##92e8e8;
+}
+.carousel-control,
+.carousel-caption
+{
+    background-color : ##053d53;
+    z-index:1000;
+    cursor : pointer;
+}
+
+.carousel-caption
+{
+    font-weight : bold;
+}
+
+usel-control,
+.carousel-caption
+{
+    background-color : ##053d53;
+    z-index:1000;
+}
+
+.carousel-caption
+{
+    font-weight : bold;
+}
+
+a.locked
+{
+    width:100px;
+}
+</style>
+
+<!-- This is the cloud carousel javascript(cloud-carousel.1.0.0.js) -->
+<script>
+//////////////////////////////////////////////////////////////////////////////////
+// CloudCarousel V1.0.5
+// (c) 2011 by R Cecco. <http://www.professorcloud.com>
+// MIT License
+//
+// Reflection code based on plugin by Christophe Beyls <http://www.digitalia.be>
+//
+// Please retain this copyright header in all versions of the software
+//////////////////////////////////////////////////////////////////////////////////
+document.addEventListener('DOMContentLoaded', function() {
+    (function($){function Reflection(img,reflHeight,opacity){var reflection,cntx,imageWidth=img.width,imageHeight=img.width,gradient,parent;parent=$(img.parentNode);this.element=reflection=parent.append("<canvas class='reflection' style='position:absolute'/>").find(':last')[0];if(!reflection.getContext&&$.browser.msie){this.element=reflection=parent.append("<img class='reflection' style='position:absolute'/>").find(':last')[0];reflection.src=img.src;reflection.style.filter="flipv progid:DXImageTransform.Microsoft.Alpha(opacity="+(opacity*100)+", style=1, finishOpacity=0, startx=0, starty=0, finishx=0, finishy="+(reflHeight/imageHeight*100)+")"}else{cntx=reflection.getContext("2d");try{$(reflection).attr({width:imageWidth,height:reflHeight});cntx.save();cntx.translate(0,imageHeight-1);cntx.scale(1,-1);cntx.drawImage(img,0,0,imageWidth,imageHeight);cntx.restore();cntx.globalCompositeOperation="destination-out";gradient=cntx.createLinearGradient(0,0,0,reflHeight);gradient.addColorStop(0,"rgba(255, 255, 255, "+(1-opacity)+")");gradient.addColorStop(1,"rgba(255, 255, 255, 1.0)");cntx.fillStyle=gradient;cntx.fillRect(0,0,imageWidth,reflHeight)}catch(e){return}}$(reflection).attr({'alt':$(img).attr('alt'),title:$(img).attr('title')})}var Item=function(imgIn,options){this.orgWidth=imgIn.width;this.orgHeight=imgIn.height;this.image=imgIn;this.reflection=null;this.alt=imgIn.alt;this.title=imgIn.title;this.imageOK=false;this.options=options;this.imageOK=true;if(this.options.reflHeight>0){this.reflection=new Reflection(this.image,this.options.reflHeight,this.options.reflOpacity)}$(this.image).css('position','absolute')};var Controller=function(container,images,options){var items=[],funcSin=Math.sin,funcCos=Math.cos,ctx=this;this.controlTimer=0;this.stopped=false;this.container=container;this.xRadius=options.xRadius;this.yRadius=options.yRadius;this.showFrontTextTimer=0;this.autoRotateTimer=0;if(options.xRadius===0){this.xRadius=($(container).width()/2.3)}if(options.yRadius===0){this.yRadius=($(container).height()/6)}this.xCentre=options.xPos;this.yCentre=options.yPos;this.frontIndex=0;this.rotation=this.destRotation=Math.PI/2;this.timeDelay=1000/options.FPS;if(options.altBox!==null){$(options.altBox).css('display','block');$(options.titleBox).css('display','block')}$(container).css({position:'relative',overflow:'hidden'});$(options.buttonLeft).css('display','inline');$(options.buttonRight).css('display','inline');$(options.buttonLeft).bind('mouseup',this,function(event){event.data.rotate(-1);return false});$(options.buttonRight).bind('mouseup',this,function(event){event.data.rotate(1);return false});if(options.mouseWheel){$(container).bind('mousewheel',this,function(event,delta){event.data.rotate(delta);return false})}$(container).bind('mouseover click',this,function(event){clearInterval(event.data.autoRotateTimer);var text=$(event.target).attr('alt');if(text!==undefined&&text!==null){clearTimeout(event.data.showFrontTextTimer);$(options.altBox).html(($(event.target).attr('alt')));$(options.titleBox).html(($(event.target).attr('title')));if(options.bringToFront&&event.type=='click'){var idx=$(event.target).data('itemIndex');var frontIndex=event.data.frontIndex;var diff=(idx-frontIndex)%images.length;if(Math.abs(diff)>images.length/2){diff+=(diff>0?-images.length:images.length)}event.data.rotate(-diff)}}});$(container).bind('mouseout',this,function(event){var context=event.data;clearTimeout(context.showFrontTextTimer);context.showFrontTextTimer=setTimeout(function(){context.showFrontText()},1000);context.autoRotate()});$(container).bind('mousedown',this,function(event){event.data.container.focus();return false});container.onselectstart=function(){return false};this.innerWrapper=$(container).wrapInner('<div style="position:absolute;width:100%;height:100%;"/>').children()[0];this.showFrontText=function(){if(items[this.frontIndex]===undefined){return}$(options.titleBox).html($(items[this.frontIndex].image).attr('title'));$(options.altBox).html($(items[this.frontIndex].image).attr('alt'))};this.go=function(){if(this.controlTimer!==0){return}var context=this;this.controlTimer=setTimeout(function(){context.updateAll()},this.timeDelay)};this.stop=function(){clearTimeout(this.controlTimer);this.controlTimer=0};
+
+    this.rotate=function(direction){
+        this.frontIndex-=direction;
+        while (this.frontIndex<0) { this.frontIndex += items.length; }
+        this.frontIndex%=items.length;
+        this.destRotation+=(Math.PI/items.length)*(2*direction);
+        this.showFrontText();
+        this.go()
+    };
+
+    this.autoRotate=function(){if(options.autoRotate!=='no'){var dir=(options.autoRotate==='right')?1:-1;this.autoRotateTimer=setInterval(function(){ctx.rotate(dir)},options.autoRotateDelay)}};this.updateAll=function(){var minScale=options.minScale;var smallRange=(1-minScale)*0.5;var w,h,x,y,scale,item,sinVal;var change=(this.destRotation-this.rotation);var absChange=Math.abs(change);this.rotation+=change*options.speed;if(absChange<0.001){this.rotation=this.destRotation}var itemsLen=items.length;var spacing=(Math.PI/itemsLen)*2;var radians=this.rotation;var isMSIE=$.browser.msie;this.innerWrapper.style.display='none';var style;var px='px',reflHeight;var context=this;for(var i=0;i<itemsLen;i++){item=items[i];sinVal=funcSin(radians);scale=((sinVal+1)*smallRange)+minScale;x=this.xCentre+(((funcCos(radians)*this.xRadius)-(item.orgWidth*0.5))*scale);y=this.yCentre+(((sinVal*this.yRadius))*scale);if(item.imageOK){var img=item.image;w=img.width=item.orgWidth*scale;h=img.height=item.orgHeight*scale;img.style.left=x+px;img.style.top=y+px;img.style.zIndex=""+(scale*100)>>0;if(item.reflection!==null){reflHeight=options.reflHeight*scale;style=item.reflection.element.style;style.left=x+px;style.top=y+h+options.reflGap*scale+px;style.width=w+px;if(isMSIE){style.filter.finishy=(reflHeight/h*100)}else{style.height=reflHeight+px}}}radians+=spacing}this.innerWrapper.style.display='block';if(absChange>=0.001){this.controlTimer=setTimeout(function(){context.updateAll()},this.timeDelay)}else{this.stop()}};this.checkImagesLoaded=function(){var i;for(i=0;i<images.length;i++){if((images[i].width===undefined)||((images[i].complete!==undefined)&&(!images[i].complete))){return}}for(i=0;i<images.length;i++){items.push(new Item(images[i],options));$(images[i]).data('itemIndex',i)}clearInterval(this.tt);this.showFrontText();this.autoRotate();this.updateAll()};this.tt=setInterval(function(){ctx.checkImagesLoaded()},50)};$.fn.CloudCarousel=function(options){this.each(function(){options=$.extend({},{reflHeight:0,reflOpacity:0.5,reflGap:0,minScale:0.5,xPos:0,yPos:0,xRadius:0,yRadius:0,altBox:null,titleBox:null,FPS:30,autoRotate:'no',autoRotateDelay:1500,speed:0.2,mouseWheel:false,bringToFront:false},options);$(this).data('cloudcarousel',new Controller(this,$('.cloudcarousel',$(this)),options))});return this}})(jQuery);
+
+    //This initialises carousels on the container elements specified.
+    var formCarousel=$("#New_Arrivals").parent();
+    $("#New_Arrivals").CloudCarousel(
+        {
+            xPos : formCarousel.width() * 0.5,
+            yPos : 10,
+            xRadius : formCarousel.width() / 2,
+            yRadius : formCarousel.height() / 7,
+            buttonLeft: $("#left-but"),
+            buttonRight: $("#right-but"),
+            altBox: $("#alt-text"),
+            titleBox: $("#title-text"),
+            minScale: 0.25,
+            reflHeight : 40,
+            reflGap : 4,
+            reflOpacity : 0.75
+        }
+    );
+    $(".loadingDiv").delay(1000);
+    $(".loadingDiv").fadeOut(1000);
+});
+</script>
+<!-- Fin du carrousel --> 
+ 
+
+<style>
+
+
+
+.carrouselFrame {
+    background: #053d53;
+    border-radius: 8px;
+    margin: 1em 0;
+    overflow: hidden;
+    padding: 1em 0;
+    position: relative;
+}
+
+.carrousel
+{
+    height : 400px;
+}
+
+.loadingDiv
+{
+    background : white;
+    position : absolute;
+    height : 100%;
+    width : 100%;
+    z-index : 2000;
+    top : 0;
+}
+#title-text{
+    color : Aqua;
+}
+.carousel-control,
+.carousel-caption
+{
+    background-color : #053d53;
+    z-index:1000;
+    cursor : pointer;
+}
+
+.carousel-caption
+{
+    font-weight : bold;
+}
+
+usel-control,
+.carousel-caption
+{
+    background-color : #053d53;
+    z-index:1000;
+}
+
+.carousel-caption
+{
+    font-weight : bold;
+}
+
+a.locked
+{
+    width:200px;
+}
+
+
+
+
+</style>
+
+ 
+ <style>
+div.gallery {
+  border: 1px solid #0086b3;
+}
+
+div.gallery:hover {
+  border: 1px solid #0086b3;
+}
+
+div.gallery img {
+  width: 80%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.responsive {
+  padding: 0 5px;
+  float: left;
+  width: 24.9%;
+}
+
+@media only screen and (max-width: 700px) {
+  .responsive {
+    width: 49.99999%;
+    margin: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+    width: 100%;
+  }
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+</style>
+</head> 
+ 
+<center>
+<strong> <Justified> 
+
+<!----- Daya testing --->
+
+
+
+
+
+
+
+<!--- Testing daya -->
+
+
+<script>
+var scrolling_duration = 250;
+var time_between_scrolling = 5000;
+
+
+function Left (button){
+    let container =  document.getElementById(button.className).getElementsByClassName("images")[0];
+    let livres = container.children;
+
+    var last = $(container).find("a img").last();
+    if ($(last).position().left + $(last)[0].clientWidth < $(".slider")[0].clientWidth) return;
+    $(container).animate({
+        left: $(container).find("a img").eq(1).position().left * -1,
+    }, scrolling_duration, function() {
+        $(container).css("left", "0");
+        $(container).append($(container).find("a").first());
+    });  
+};
+function Right (button){
+    let container =  document.getElementById(button.className).getElementsByClassName("images")[0];
+    let livres = container.children;
+
+    var last = $(container).find("a img").last();
+    if ($(last).position().left + $(last)[0].clientWidth < $(".slider")[0].clientWidth) return;
+    $(container).animate({
+        left: $(container).find("a img").eq(1).position().left,
+    }, scrolling_duration, function() {
+        $(container).css("left", "0");
+        $(container).prepend($(container).find("a").last());
+    });
+};
+
+/*
+window.addEventListener('load', function() {
+    function setPosition() {
+        $(".images").each(function(i) {
+            var last = $(this).find("a img").last();
+            if ($(last).position().left + $(last)[0].clientWidth < $("#sliders")[0].clientWidth) return;
+            $(this).animate({
+                left: $(this).find("a img").eq(1).position().left * -1,
+            }, scrolling_duration, function() {
+                $(this).css("left", "0");
+                $(this).append($(this).find("a").first());
+            });
+        });
+    }
+    //setInterval(setPosition, time_between_scrolling);
+});
+*/
+</script>
+
+<script>
+        /* Barcode in dropdown */
+/*$("select[name='idx']").append("<option value='bc'>Barcode</option>");*/
+
+
+/* No cover image available */
+$(document).ready(function(){
+    $('.no-image').remove();
+});
+
+
+/* Hide moresearches tabs */
+$("li:contains('Tag cloud')").hide();
+$("li:contains('Authority search')").hide();
+
+/*$($("#logo").hide();*/
+
+
+/* Change name "Library as a "Contact US" */
+/*$("a:contains('Library')").text("Contact Us");*/
+
+
+/* Hide source of acquisition details */
+$('td:nth-child(10),th:nth-child(10)').hide();
+
+
+    </script>
+
+
+<!--- testing ends-->
+
+
+<br>
+<body>
+ <br> 
+ <h3 style="text-align:center;  color:#086a91;"><b><i class="fa fa-book me-3"></i> <b> NDLI CLUB MYRA SCHOOL OF BUSINESS   </h3> </b>
+<hr class="new1">
+
+<img src="/ndl.png" width="300" height="200" style="border:0.000px solid yellow">
+<br> <br> 
+
+
+<!---<img src="/foun.jpg" alt=" " width="600" height="300"> <br><br>
+
+<p><a href="https://www.youtubeeducation.com/embed/HjS5kcbrb7c">Visit Youtube.com!</a></p> --->
+<br>
+
+<!------ <iframe width="100%" height="300" src="https://www.youtubeeducation.com/embed/HjS5kcbrb7c" title="Global Event: The Leader in You" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="border:1px solid black;"> </iframe>
+<BR>
+<BR>  ----->  
+
+
+<p> Seminar, Workshop & Webinar Series </p>
+<h2>  </h2>
+
+<a href="https://in.linkedin.com/company/egrow-foundation?trk=public_post_feed-actor-name"
+  "target="_blank" > EGROW MSME Lecture Series [Click Here]   </a>  </p>
+
+<a class="link-no-visited-state hover:no-underline" data-tracking-control-name="about_website" href="https://www.linkedin.com/redir/redirect?url=http%3A%2F%2Fegrowfoundation%2Eorg&urlhash=Ucjh&trk=about_website" target="_blank" rel="noopener" data-tracking-will-navigate="" aria-describedby="websiteLinkDescription">Website: 
+      http://egrowfoundation.org
+      <icon class="align-middle lazy-loaded" aria-hidden="true" aria-busy="false"><svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" focusable="false" class="lazy-loaded" aria-busy="false">
+  <path style="fill:currentColor" d="M12,10v3a1,1,0,0,1-1,1H3a1,1,0,0,1-1-1V5A1,1,0,0,1,3,4H6V6H4v6h6V10h2Zm1-8H8V4h2.67L6,8.67,7.33,10,12,5.33V8h2V3A1,1,0,0,0,13,2Z"></path>
+</svg></icon>
+    </a>
+
+<img src="/egr.png" " width="300" height = "150"> <BR> <BR>
+ 
+<center>
+
+ <br>
+
+ 
+<h2 style="color:#086a91;"><b> Top IIRF's MBA Colleges in India 2025: </h2> </B> 
+
+     <hr class="new1">   
+<img src="/iirf1.png" width="150" height="100"  style=" border: .3px solid Aqua;" > </a> 
+<br> <h6 style="text-align:center;  color:#086a91;"><b>(Indian Institutional Ranking Framework)</h6>   
+</b><BR> 
+<h2 style="color:#086a91;" ><b> Mysore Royal Academy : Achievement</h2> </b>
+<img src="/IIRF0.png" width="600" height="500"  style=" border: .3px solid Aqua;" > </a> 
+<BR>
+
+
+    <p>Open IIRF Website <a href="https://iirfranking.com/college/myra-school-of-business-mysuru/60a7793410a105bc63ff3da6 "target="_blank" >Click Here (MSB Private)</a>  </p>
+ 
+
+
+
+
+
+ <center>  
+        <h3 style="text-align:center;  color:#086a91;"><b><i class="fa fa-book me-3"></i> Student Handbook</h3> 
+ 
+     <hr class="new1">   
+ 
+    <p>Open a 
+Student Handbook file <a href="/MSB Student Hand Book 2023-24.pdf"target="_blank" >Click Here</a>.</p>
+ 
+<style>
+table, th, td {
+  border:1px solid navyblue;
+}
+
+
+</style>
+<body>
+<BR>
+ 
+<h2 style="color:#086a91;"> <b> LIBRARY & PEARSON VUE EXAM HOURS (9:30AM TO 5:00PM) & (9:30AM to 6:15PM- Exam)</h2></b> <hr class="new1">
+<table style="width:100%">
+   <tr>
+
+    <th style="color:#086a91;">MSB-LIBRARY </th>
+<th style="color:#086a91;">MONDAY-FRIDAY CIRCULATION HOURS </th>
+
+    <th style="color:#086a91;">LUNCH-HOURS</th>
+    <th style="color:#086a91;">SATURDAY CIRCULATION HOURS</th>
+   
+  </tr>
+  <tr>
+    
+<td style="color:#086a91;">LIBRARY HOURS </td>
+    <td style="color:#ff00ff;">10AM to 1.00PM & 2.30PM to 5.00PM</td>
+    <td style="color:#ff00ff;">1.00PM to 2.00PM</td>
+<td style="color:#ff00ff;">10AM to 1.00PM</td>
+ 
+  </tr>
+
+<TR> <B>
+ <th style="color:#086a91;">PEARSON VUE CENTER SITE ID:77668</th>
+     <th style="color:#086a91;">MONDAY-FRIDAY: VUE EXAM HOURS </th>
+ <th style="color:#086a91;">LUNCH-HOURS</th>
+    <th style="color:#086a91;">SATURDAY: EXAM HOURS </th>
+</TR> 
+
+<td style="color:#086a91;">VUE EXAM HOURS </td> </B>
+    <td style="color:#ff00ff;">9.30AM to 1.00PM -(1.30PM)   & 2.00PM -(2.15PM) to 6.15PM </td>
+    <td style="color:#ff00ff;">1.00PM to 2.00PM (1.30PM TO 2.15PM)</td>
+  <td style="color:#ff00ff;">9.30AM to 1.30PM  </td>
+  
+</TR>  
+</table> <br>
+ 
+<p> Please Co-operate and make use of the above Timings.  (Some EXAMS may go beyond the given Time limits, including LUNCH & CLOSING HOURS) </p>
+ </h6>
+</body> <br> 
+</html>
+  
+<style>
+ box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+.column {
+  float: left;
+  width: 33.3%;
+  margin-bottom: 16px;
+  padding: 0 8px;
+}
+
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.container {
+  padding: 0 16px;
+}
+
+.container::after, .row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.title {
+  color: grey;
+}
+
+.button {
+  border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 8px;
+  color: white;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.button:hover {
+  background-color: #555;
+}
+ 
+body {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+} 
+
+.column {
+  float: left;
+  width: 25.00%;
+  padding: 1px;
+}
+
+/* Clearfix (clear floats) */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+ .avatar {
+  vertical-align: middle;
+  width: 10%;
+  height: 10%;
+  border-radius: 50%;
+
+}
+
+img.avatar {
+  width: 15%;
+  border-radius: 50%;
+}
+
+img {
+  border:  5px solid  Transparent;
+}
+
+img {
+  background: 5px Transparent;
+}
+
+
+div.gallery {
+  border: 1px solid #ccc;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 50%;
+  height: auto;
+}
+
+div.desc {
+  padding: 10px;
+  text-align: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.responsive {
+  padding: 0 5px;
+  float: left;
+  width: 24.44%;
+}
+
+@media only screen and (max-width: 700px) {
+  .responsive {
+    width: 100%;
+    margin: 4px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+    width: 100%;
+  }
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+</style>
+
+
+</head>
+
+ 
+<style>
+div.gallery {
+  margin: 5px;
+  border: 1px solid #ccc;
+  float: left;
+  width: 80px;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+/* Large rounded   border */
+hr.new1  {
+  border: 2px solid #053d53;
+  border-radius: 2px;
+}
+</style>
+
+
+
+</style>
+
+
+
+ <!-- <h3 style="text-align:center;background:#BFE0EF;border-top:1px solid #053d53;border-bottom:1px solid #053d53;color:#086a91;"><b> Book Donation Drive </h3></b></style>-->
+ <br>
+ <h3 style="text-align:center;  color:#086a91;"><b><i class="fa fa-book me-3"></i> <b> Book Donation Drive </h3></b>
+<hr class="new1">
+
+<img src="/dayabook.png" width="800" height="600"  style=" border: 3px solid Aqua;" > </a>
+<br>
+
+
+<!---<h3 style="text-align:center;background:#BFE0EF;border-top:1px solid #053d53;border-bottom:1px solid #053d53;color:#086a91;"><b> Student Handbook </h3></b></style> -->
+ 
+
+
+<!--<h3 style="text-align:center;background:#BFE0EF;border-top:1px solid #053d53;border-bottom:1px solid #053d53;color:#086a91;"><b> THE BOOK DONORS</h3></b></style>-->
+        
+ <br>
+ <h3 style="text-align:center;  color:#086a91;"><b><i class="fa fa-book me-3"></i> <b> THE BOOK DONORS</h3></b> 
+<hr class="new1">
+<p>The Library Thanks to the Donors who donated their Favourite Books to the Library Inventory.</p>
+
+<div class="responsive">
+<div class="gallery">
+ 
+<img src="/Mr Kanthraj Urs.jpg"  class="avatar" >
+  <div class="desc">  <h6 style="color:#086a91;"> <br><b>Mr Kanthraj Urs </b>  <br>Trustee <br> Mysore Royal Academy <br> Mysore   </h6> </a> <br> </div> 
+</div> </div>  
+
+  
+<div class="responsive">
+<div class="gallery">
+ 
+<img src="/TSN.jpg"  class="avatar" >
+  <div class="desc">  <h6 style="color:#086a91;"> <br><b>Mr. T S Narayana  Rao  </b>  <br> VIP <br> Mysore <br> Karnataka    </h6> </a> <br> </div> 
+</div> </div>  
+   
+<div class="responsive">
+<div class="gallery">
+    
+<img src="/jayram.png" alt=""   class="avatar" alt="Avatar" class="avatar">
+<div class="desc"> <h6 style="color:#086a91;"> <b> Mr. Jayaram Haravu </b> <br> Governing Body Member <br> 
+Acharya Vidya Kula <br> CBSE - School <br> Mysore </h6> </a>  </div>  
+</div>  </div>  
+    
+     
+<div class="responsive">
+  <div class="gallery">
+    
+<img src="/dns/Abhis.jpg" alt=""    class="avatar" alt="Avatar" class="avatar">
+    <div class="desc">  <h6 style="color:#086a91;"> <b> Prof. Abhijith Seetharam </b>   <br> Assistant Professor <br>
+MYRA School of Business  <br> Mysore <br>  Karnataka </h6></a>  </div>  
+  </div>  </div>  
+  
+ 
+ <br> 
+ <div class="clearfix"></div>
+<br>
+
+  <div class="responsive">
+  <div class="gallery">
+     
+     <img src="/Jagadeesh.png" alt=""    class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Dr. R. Jagadeesh </b> 
+  <br>Professor<br> x-MSB - Mysore <br><br></h6></a> </div>
+  </div>  </div>
+
+ 
+    
+<div class="responsive">
+  <div class="gallery">
+    
+     <img src="/deepamadam.JPG" alt=""   class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Ms.Deepa Jagannath </b> 
+  <br> Office of Dean  <br>MYRA School of Business
+ <br> MSB - Mysore   <br></h6> </a> </div>
+  </div>  </div>
+
+   
+<div class="responsive">
+  <div class="gallery">
+    
+     <img src="/Dr shobhana.jpg" alt=""   class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Dr. Shobhana S,  </b> 
+  <br> Manager, Academic Office  <br>MYRA School of Business
+ <br> MSB - Mysore   <br></h6> </a> </div>
+  </div>  </div>
+
+<div class="responsive">
+  <div class="gallery">
+     
+     <img src="/Lata.jpg" alt=""    class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Dr. Lata Chakravarthy </b> 
+  <br>Professor<br>  MSB - Mysore <br><br></h6></a> </div>
+  </div>  </div>
+
+<div class="responsive">
+  <div class="gallery">
+
+     
+     <img src="/ram.jpg" alt=""   class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> S R Ramprasad </b>   <br>Non Teaching Staff - MSB <br> Mysore </h6> </a> </div>
+  </div>  </div>
+
+
+<div class="responsive">
+  <div class="gallery">
+     
+     <img src="/Anjana.jpg" alt=""    class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Anjana K.S </b>  <br> PGDM-2021-06 <br>
+MSB-Alumni- Mysore <br></h6> </a> </div>
+  </div>  </div>
+
+
+  
+  <div class="responsive">
+  <div class="gallery">
+     
+     <img src="/adi.jpeg" alt=""  class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b>  Mr. Adi Ganesh </b>  <br> PGDM-2021-03 |
+MSB-Alumni <br> Mysore </h6> </a> </div>
+  </div>  </div>
+  
+  
+
+  <div class="responsive">
+  <div class="gallery">
+     
+     
+<img src="/demo.JPG" alt=""  class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Dr. Ravi Srinivasan </b>   <br> (Bangalore)
+Through Dean Sir  <br> MSB - Mysore  </h6> </a> </div>
+  </div>  </div>
+
+<div class="responsive">
+  <div class="gallery">
+          
+<img src="/demo.JPG" alt=""   class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Mr. Swaroop </b> <br> (Bangalore)
+Through Dean Sir  <br> MSB - Mysore </h6> </a> </div>
+  </div>  </div>
+  
+      
+<div class="responsive">
+  <div class="gallery">
+     
+     
+<img src="/demo.JPG" alt=""   class="avatar" alt="Avatar" class="avatar"> 
+     <div class="desc"> <h6 style="color:#086a91;"> <b> Mr. G.Srinivasan </b> – Co Founder <br> Dawn Consulting <br>
+Through Dean Sir :-  MSB - Mysore  </h6> </a> </div>
+  </div>  </div>
+
+  
+ <br> 
+ <div class="clearfix"></div>
+<br> 
+ 
+ 
+</body>
+
+
+<!---- Testing new ---->
+
+<!---check it -->
+
+
+
+ 
+ </h3></b></style>
+
+
+<!--- testing -->
+
+
+<!--- testing ends-->
+
+
+
+
+<center>
+<style>
+div.gallery {
+  margin: 5px;
+  border: 1px solid #23A6A8;
+  float: left;
+  width: 100%;
+ 
+}
+
+div.gallery:hover {
+  border: 1px solid #00E9FF;
+}
+
+div.gallery img {
+  width: 100%;
+    
+}
+
+div.desc {
+  padding: 20px;
+  text-align: center;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 30px;
+  text-align: center;
+}
+
+.flex-item-left {
+  background-color:;
+  padding: 10px;
+  flex: 50%;
+}
+
+.flex-item-right {
+  background-color: ;
+  padding: 10px;
+  flex: 50%;
+}
+
+/* Responsive layout - makes a one column-layout instead of a two-column layout */
+@media (max-width: 800px) {
+  .flex-item-right, .flex-item-left {
+    flex: 100%;
+  }
+}
+
+
+
+
+</style>
+
+</head>
+ 
+
+
+<h3 style="text-align:center; "><b> <img _ngcontent-serverapp-c60="" class="logo mx-auto mb-4 ng-tns-c60-2 ng-star-inserted" src="/Logo.svg" alt="null" style=""> </h3></b></style><hr class="new1"> 
+
+<img src="/11.png"   height="100%" width="100%"; style=" border: 1.5px solid Aqua;" > </a>
+
+<img src="/test.jpg" height="auto" width="auto"; style=" border: 1.5px solid Aqua;" >
+ </a>
+
+<!--- testing-->
+
+
+<!--- testing ends--->
+
+
+
+ 
+<h3> <a href="https://pearsonpte.com/ctf-assets/yqwtwibiobs4/5oZfcuVAHbmHjJLFQ1z1gv/9bdd0f96c7aa7c9653256f4258431ea8/PTE_Academic_Test_Taker_Handbook_April_2024_V5.pdf" target="_blank" class="bold-mark ">Download PTE Academic Handbook </a>  
+
+<br>
+
+<a href="https://pearsonpte.com/ctf-assets/yqwtwibiobs4/4s6iHqCU3jsqWNC2tDZeCk/98120ff2326b4a32be7054e2a6035180/PTE_Home_Test_Taker_Handbook_April_2024_V5.pdf" target="_blank" class="bold-mark "> Download PTE Academic Home</a> 
+
+<br>
+
+ <a href="https://pearsonpte.com/ctf-assets/yqwtwibiobs4/78URBdlI1OHdcynWIiZqxC/cb8b7a685bde29e1f449ff8e79bcb3c0/PTE_Academic_Online_Test_Taker_Handbook_August_2023_V5.pdf" target="_blank" class="bold-mark "> PTE Academic Online Handbook </a>
+
+
+
+</h3>
+<br>
+<h3 style="text-align:center; "><b> Pearson-VUE | MYRA Achievement </h3></b></style> <hr class="new1">
+
+<img src="/5years.jpg" width="auto" height="auto">
+<center>
+<br>
+
+<h3 style="text-align:center;"> <b> <img _ngcontent-serverapp-c60="" class="logo mx-auto mb-4 ng-tns-c60-2 ng-star-inserted" src="/Logo.svg" alt="null" style="">   TEST ADMINS </h3></b></style>
+ <hr class="new1">
+
+<div class="responsive">
+  <div class="gallery"  >
+<img src="/harish.jpg" alt="" width="600" height="400" class="avatar"> 
+       
+    </a>
+    <div class="desc"   <h5 style="color:#053d53; BACKGROUND:White;"> 
+Mr. Harish R  <br>
+   System Adminstrator  <br> MSB - Mysore  </h5> </div>  
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+<img src="/team4.jpg" alt="" width="600" height="400" class="avatar">
+       
+    </a>
+    <div class="desc"    <h5 style="color:#053d53; BACKGROUND:white;">  
+Mr. Dayananda D  <br>
+  Librarian & VUE Test Admin <br>MSB-Mysore  </h5></div>
+  </div>
+   </div>
+ 
+<div class="clearfix"></div>
+
+
+
+
+<!---- testing -->
+
+
+<!--- testing ends-->
+
+
+
+
+OpacNavRight
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  </head>
+
+
+<center>
+<strong> <Justified> 
+
+<!--- testing-->
+ 
+
+ <center>
+
+
+<style>
+ 
+body {
+font: normal normal 14px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #000000;
+background: #053d53 none repeat scroll top left;
+padding: 0 40px 40px 40px;
+}
+html body .region-inner {
+min-width: 0;
+max-width: 100%;
+width: auto;
+}
+h2 {
+font-size: 24px;
+}
+a:link {
+text-decoration:none;
+color: #0033cc ;
+}
+a:visited {
+text-decoration:none;
+color: #0033ff;
+}
+a:hover {
+text-decoration:underline;
+border-bottom: 1px solid blue;
+color: #0033cc;
+}
+
+
+ </style> 
+<!-----
+<vaadin-tabs style="height:100%;" selected="2" orientation="horizontal" role="tablist" aria-orientation="horizontal">
+                    <vaadin-tab aria-selected="false" role="tab" orientation="horizontal" tabindex="-1">
+                      <a tabindex="-1" rel="noopener" href="https://ndl.iitkgp.ac.in/">
+                        NDLI
+                      </a>
+                    </vaadin-tab>
+                    <vaadin-tab aria-selected="false" role="tab" orientation="horizontal" tabindex="-1">
+                      <a tabindex="-1" rel="noopener" href="/admin-login">    </a>
+                    </vaadin-tab>
+                    <vaadin-tab aria-selected="true" role="tab" orientation="horizontal" tabindex="0" selected="">
+                      <a tabindex="-1" rel="noopener" href="/sign-up">   </a>
+                    </vaadin-tab>
+                    <vaadin-tab aria-selected="false" role="tab" orientation="horizontal" tabindex="-1">
+                      <a tabindex="-1" target="_blank" rel="noopener" href="https://club.ndl.iitkgp.ac.in/club-home">
+                        NDLI CLUB<iron-icon icon="vaadin:external-link" class="size-desktop"></iron-icon>
+                      </a>
+                    </vaadin-tab>
+                    <vaadin-tab aria-selected="false" role="tab" orientation="horizontal" tabindex="-1">
+                      <a tabindex="-1" rel="noopener" href="/club-about">   </a>
+                    </vaadin-tab>
+                    <vaadin-tab aria-selected="false" role="tab" orientation="horizontal" tabindex="-1">
+                      <a tabindex="-1" rel="noopener" href="/club-highlights">  </a>
+                    </vaadin-tab>
+                  </vaadin-tabs>
+
+---->
+<!----- Days testing ends --->
+
+
+
+
+
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Float four columns side by side */
+.column {
+  float: left;
+  width: 35%;
+  padding: 0 5px;
+}
+
+.row {margin: 0 -5px;}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive columns */
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+    display: block;
+    margin-bottom: 10px;
+  }
+}
+
+/* Style the counter cards */
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  text-align: center;
+  background-color: #444;
+  color: #053d53;
+}
+
+.fa {font-size:50px;}
+</style>
+</head>
+<body>
+
+<h2></h2>
+<p></p>
+<br>
+
+
+<!--testing ends-->
+
+<style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+table.center{
+  margin-left: auto; 
+  margin-right: auto;
+}
+</style>
+ 
+ 
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Float four columns side by side */
+.column {
+  float: left;
+  width: 35%;
+  padding: 0 5px;
+}
+
+.row {margin: 0 -5px;}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+ 
+
+/* Style the counter cards */
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  padding: 16px;
+  text-align: center;
+  background-color: #444;
+  color: #053d53;
+}
+
+.fa {font-size:50px;}
+</style>
+</head>
+
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+
+
+
+<style>
+.accordion {
+  background-color: #053d53;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 50%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+  color: white;
+}
+
+.active, .accordion:hover {
+  background-color: #053d53; 194486; 
+  color: white;
+}
+
+.panel {
+  padding: 0 20px;
+  display: none;
+  background-color: white;
+  overflow: hidden;
+}
+</style>
+
+
+
+
+
+<style>
+.accordion {
+  background-color: #194486;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 58%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+  color: #eeeeec;
+}
+
+.active, .accordion:hover {
+  background-color: #053d53; 194486; 
+  color: white;
+ 
+}
+
+.panel {
+  padding: 0 18px;
+  display: none;
+  background-color: #ffffff; d6f5f5; eeeeec;
+  overflow: hidden;
+}
+</style>
+
+
+<!---  testing sep 24 -->
+
+
+<!--- testing ends --->
+
+
+
+
+<CENTER>
+<!--<h3 style="text-align:center;background:#BFE0EF;border-top:1px solid #053d53;border-bottom:1px solid #053d53;color:#086a91;"><b> E-RESOURCE LINKS </h3></b></style> --> 
+
+
+
+
+
+
+
+
+<!--- testing july --->
+<center>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
+        <a class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <h2 class="m-0 text-primary"><i class="fa fa-book me-3"></i> Library Resources</h2>        </a>
+
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="courses.html" class="nav-item nav-link">Courses</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu fade-down m-0">
+                        <a href="team.html" class="dropdown-item">Our Team</a>
+                        <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                        <a href="404.html" class="dropdown-item">404 Page</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+            <a href="" class="btn btn-primary py-4 px-lg-5 d-none d-lg-block">Join Now<i class="fa fa-arrow-right ms-3"></i></a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+<!--- july testing -->
+
+
+
+
+<h2  style="color:#053d53;"> <b>  </b> </h2>
+<button class="accordion"><b>E-JOURNALS</b></button>
+<div class="panel" style="display: none;">
+
+
+<a href="https://ndl.iitkgp.ac.in/he_browse/learningResourceType?learningResourceType%5B%5D=lectureNotes"target="_blank">NATIONAL DIGITAL LIBRARY OF INDIA</a> <br> <br>
+
+
+<a href="https://doaj.org/" target="_blank">DOAJ</a> <br>
+<br>
+<a href="http://search.ebscohost.com" target="_blank">EBSCO host</a> <br> 
+<br>
+
+<a href="https://www.economist.com/" target="_blank"> THE ECONOMIST </a>
+<br> 
+<br>
+
+<a href="https://hbr.org/ " target="_blank">HBR </a> 
+<br> 
+<br>
+
+
+<a href="https://www.gsb.stanford.edu/faculty-research/case-studies" target="_blank"> STANFORD GSB</a> <br>
+<br>
+<a href="https://ieeexplore.ieee.org/Xplore/home.jsp" target="_blank">IEEE</a>  <br><br>
+<a href="http://www.emerald.com/insight" target="_blank">EMERALD</a> <br><br>
+
+<a href="https://www.thecasecentre.org/search/presearch.cfm?p=135&pt=1&free=1" target="_blank"> BABSON COLLEGE </a>  <br> <br>
+
+<a href="https://www.thecasecentre.org/search/presearch.cfm?p=93&free=1" target="_blank"> COPENHAGEN BUSINESS SCHOOL </a>  <br> <br>
+
+
+
+</div>
+
+
+<button class="accordion active"><b>E-BOOKS</b></button>
+<div class="panel" style="display: block;">
+ 
+
+  <a href="https://ndl.iitkgp.ac.in/he_browse/learningResourceType?learningResourceType%5B%5D=book"target="_blank"> NATIONAL DIGITAL LIBRARY OF INDIA</a> <br> <br>
+
+
+<a href="https://books.google.co.in/?hl=en" target="_blank">GOOGLE BOOKS</a> <br>
+<br>
+
+
+
+  <a href="https://directory.doabooks.org/" target="_blank">DOAB</a> 
+<br> <br>
+
+
+  <a href="https://publishing.cdlib.org/ucpressebooks/search?style=eschol;smode=advanced
+" target="_blank"> UC PRESS E-BOOKS </a> 
+<br> <br>
+
+
+
+  <a href="https://z-lib.is/" target="_blank">Z-LIBRARY</a> 
+<br><br>
+
+  <a href="https://www.emerald.com/insight/browse/publications" target="_blank">EMERALD</a><br><br>
+
+<a href="https://www.oapen.org/home" target="_blank">OPEN LIBRARY</a><br><br>
+
+<a href="https://www.gutenberg.org/" target="_blank">PROJECT GUTENBERG</a> <br><br>
+
+ <a href="http://www.rarebookroom.org/" target="_blank">RARE BOOK ROOM</a>  <br><br>
+    
+</div>
+  
+  <button class="accordion active"><b>NPTEL</b></button>
+<div class="panel" style="display: block;">
+  <a href="https://archive.nptel.ac.in/index.html" target="_blank">NATIONAL PROGRAMME ON TECHNOLOGY ENHANCED LEARNING (NPTEL)</a><br><br>
+
+</div>
+
+<button class="accordion"><b>E-DATABASES</b></button>
+<div class="panel" style="display: none;">
+ 
+         <a href="https://shodhganga.inflibnet.ac.in/" target="_blank">SHODHGANGA</a> <br><br>
+ 
+<a href="https://search.ebscohost.com/ " target="_blank"> EBSCO </a> <br> <br>
+
+<a href="https://www.indiastat.com/ " target="_blank"> INDIASTAT</a> <br><br>
+
+<a href="https://clarivate.com" target="_blank">WEB OF SCIENCE</a><br><br>
+
+<a href="https://www.manupatrafast.in/" target="_blank"> MANUPATRA </a><br><br>
+
+<a href="https://data.worldbank.org" target="_blank">WORLD BANK OPEN DATA</a>  <br><br>
+
+<a href="https://prowessiq.cmie.com/ " target="_blank">PROWESSIQ</a>
+ <br><br>
+ 
+</div>
+
+<button class="accordion"><b>PATENTS AND STANDARDS</b></button>
+<div class="panel" style="display: none;">
+ 
+<a href="https://www.ecma-international.org/publications-and-standards/standards/" target="_blank">ECMA </a> <br><br>
+<a href="https://worldwide.espacenet.com/?locale=en_EP" target="_blank">ESP@CENET</a> <br><br>
+<a href="https://www.ogc.org/docs/is" target="_blank">OGC</a><br> <br>
+
+
+</div>
+
+<button class="accordion"><b> ONLINE PLAGIARISM</b></button>
+<div class="panel" style="display: none;">
+
+ 
+         <a href=" https://gradesfixer.com/plagiarism-checker/" target="_blank">GRADESFIXER </a> <br> <br>
+
+<a href=" https://studymoose.com/free-plagiarism-checker" target="_blank">STUDYMOOSE </a> <br> <br>
+
+</div>
+
+<button class="accordion"><b> GMAT QUESTION BANK</b></button>
+<div class="panel" style="display: none;">
+
+<a href="https://www.manhattanreview.com/free-gmat-practice-questions/?qbsec=0/" target="_blank"> 
+												<i class="fa-xs fa-solid fa-caret-right"></i> GMAT  <small class="text-muted"> (Free Practice Questions) </small>
+											</a> <BR> <BR>
+
+
+
+</DIV>
+
+
+<button class="accordion"><b> PRACTICE ONLINE TESTS RESOURCES</b></button>
+<div class="panel" style="display: none;">
+
+ <a href=" https://www.tcyonline.com/exam-preparation-pte/107197/pte" target="_blank"> PTE ACADEMIC TEST  </a> <br> <br>
+
+
+<a href="https://www.manhattanreview.com/enroll/?eid=12941&entry=eJzTTytKTdVNz00s0S0oSkwuyUxO1S1JLS7RBwB2vQk8#co" target="_blank"> GMAT Practice Tests  </a> <br> <br>
+
+
+
+ <a href=" https://www.assessmentday.co.uk/resources/index.html?_gl=1*bvil47*_ga*MTQzMjQxMDE5NC4xNjkzNTY0Mzgw*_ga_S04NDDMHWQ*MTY5MzU2NDM3OS4xLjEuMTY5MzU2NDY2My4xNC4wLjA.&_ga=2.177277603.762058113.1693564380-1432410194.1693564380" target="_blank"> RESOURCES </a> <br> <br>
+
+
+        
+         <a href=" https://www.assessmentday.com/" target="_blank"> Pass employer tests </a> <br> <br>
+
+
+  <a href="https://member.assessmentday.com/member/signup/free-trial?_ga=2.169047140.415100165.1693559867-2114372961.1693559867&_gl=1*h0j8kd*_ga*MjExNDM3Mjk2MS4xNjkzNTU5ODY3*_ga_S04NDDMHWQ*MTY5MzU1OTg2Ny4xLjEuMTY5MzU2MTYxMi42MC4wLjA. " target="_blank"> AssessmentDay </a> <br> <br>
+
+
+</div>
+
+
+
+<button class="accordion"><b>USEFUL LINKS</b></button>
+<div class="panel" style="display: none;">
+
+<a href="https://scholar.google.com/" target="_blank"> GOOGLE SCHOLAR </a> <br><br>
+
+
+          <a href="https://vidyamitra.inflibnet.ac.in/" target="_blank">E-ACHARYA </a> <br><br>
+
+            <a href="https://www.egyankosh.ac.in/" target="_blank">E-GYANKOSH</a> <br><br>
+            <a href="https://ess.inflibnet.ac.in/" target="_blank">E-SHODH SINDHU</a> <br><br>
+
+          <a href="https://www.e-yantra.org//" target="_blank">E-YANTRA</a> <br><br>
+	<a href="https://fossee.in/" target="_blank">FOSSEE</a> <br><br>
+        <a href="https://indianculture.gov.in/" target="_blank">INDIAN CULTURE</a> <br><br>
+
+        <a href="https://www.karnatakadigitalpubliclibrary.org/" target="_blank"> KDPL</a> <br><br>
+<a href="https://nptel.ac.in" target="_blank">NPTEL</a><br>
+        <a href="https://ndl.iitkgp.ac.in/" target="_blank">NDLI</a><br><br>
+
+<a href="https://club.ndl.iitkgp.ac.in/club-home" target="_blank">NDLI-CLUB</a><br><br>
+
+        <a href="https://swayam.gov.in" target="_blank">SWAYAM</a><br><br>
+        
+        <a href="https://www.swayamprabha.gov.in/index.php/home" target="_blank">SWAYAMPRABHA</a><br><br>
+       <a href="https://spoken-tutorial.org/" target="_blank">SPOKEN TUTORIAL</a></li>
+<br><br>
+  <a href="https://arxiv.org/" target="_blank">ORXIV</a> <br><br>
+</div>
+
+<button class="accordion"><b>PEARSON VUE</b></button>
+<div class="panel" style="display: none;">
+
+          <a href="https://home.pearsonvue.com/Test-takers.aspx" target="_blank">  HOME-PEARSON VUE.COM</a><br><br>
+
+<a href="https://connect.pearsonvue.com/Connect/#/authenticate" target="_blank"> PEARSON VUE CONNECT </a><br><br>
+
+<a href="https://home.pearsonvue.com/help" target="_blank"> PEARSON VUE HELP </a><br>
+<br>
+</div>
+
+<script>
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var panel = this.nextElementSibling;
+    if (panel.style.display === "block") {
+      panel.style.display = "none";
+    } else {
+      panel.style.display = "block";
+    }
+  });
+}
+</script>
+
+
+</center>
+</strong> </Justified> </div>
+
+
+<!--- cluster check---> 
+ <div id="Panel_Cluster_statisics" class="container statistics" style="width:100%;">
+		
+                                <table align="left" border="1" cellspacing="4" style="border-color: #009999; text-align: left; color: #053d53; font-family: Arial; font-size: medium;" width="100%">
+                                    <tr>
+                                        <td colspan="2" style="background-color: #053d53; text-align: center;">
+                                            <span id="Label18" style="color:White;font-weight:bold;">CLUSTER STATISTICS</span>
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #D5EAFF;">
+                                        <td>
+                                            <span id="Lbl_TotalTitles">Book Titles</span>
+                                        </td>
+                                        <td>
+                                            <span id="Lbl_TotalTitles2" class="w3-badge w3-green">3867 </span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <span id="Lbl_TotalHold">Books Volume</span>
+                                        </td>
+                                        <td>
+                                            <span id="Lbl_TotalHold2" class="w3-badge w3-red"> 5868 </span>
+                                        </td>
+                                    </tr>
+                                    <tr style="background-color: #D5EAFF;">
+                                        <td>
+                                            <span id="Lbl_TotalMembers">EBooks (EBSCOhost)</span>
+                                        </td>
+                                        <td>
+                                            <span id="Lbl_TotalMembers2" class="w3-badge w3-yellow"> 564593</span>
+                                        </td>
+                                    </tr>
+<td>
+                                            <span id="Lbl_TotalMembers">EBooks Volume (EBSCOhost)</span>
+                                        </td>
+                                        <td>
+                                            <span id="Lbl_TotalMembers2" class="w3-badge w3-yellow"> 23655621</span>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <span id="Lbl_TotalArticles">Journals (India) (HBPE)</span>
+                                        </td>
+                                        <td>
+                                            <span id="Lbl_TotalArticles2" class="w3-badge  w3-amber">  16</span>
+                                        </td>
+                                    </tr>
+
+                                    <tr style="background-color: #D5EAFF;">
+                                         
+                                    </tr>
+
+
+                                    <tr>
+                                        <td>
+                                            <span id="Lbl_TotalFullText">Journals Abroad (HBPE)</span>
+                                        </td>
+                                        <td>
+                                            <span id="Lbl_TotalFullText_data" class="w3-badge w3-blue"> 177 </span>
+                                        </td>
+                                    </tr>
+ <tr>
+                                        <td>
+                                            <span id="Lbl_TotalFullText">Journals Volume (HBPS)</span>
+                                        </td>
+                                        <td>
+                                            <span id="Lbl_TotalFullText_data" class="w3-badge w3-blue"> 945 </span>
+                                        </td>
+                                    </tr>
+
+                                    <tr style="background-color: #D5EAFF;">
+                                                                                
+                                    </tr>
+ 
+
+                                </table>
+                            
+	</div>
+
+<br>
+
+
+
+<!--- cluster check---> 
+ 
+
+
+ <!---new--->
+<center>
+<h6 style="color:orange;"><b>  <a href="https://search.ebscohost.com" target="_blank"><img src="/ebsco.png" class="img-fluid"
+             width="200" height="200"> <br> Click to Access </a> </h6></b></style> 
+
+<br>
+
+<br>
+<br>
+
+<center>
+
+<h6 style="color:orange;"><b>  <a href="https://awsone.capitaline.com/login.html?flag=T" target="_blank"><img src="/capital.png" class="img-fluid"
+             width="300" height="250"> <br> Click to Access </a> </h6></b></style> 
+
+
+<br> <br> 
+
+<img src="/ndl.png" width="300" height="200" style="border:0.000px solid yellow">
+<br> <br> 
+ 
+
+
+ <h5 style="color:#086a91;"><strong>  Club Registration Number :  INKANC3PCQJJWNH  </strong> <br>
+   </h5>
+<br>  
+<div>
+ 
+       
+  <h5 style="color:#086a91;"> SCAN CODE </h5>
+    </vaadin-grid-cell-content><vaadin-grid-cell-content slot="vaadin-grid-cell-content-12">
+       
+<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5CAYAAAB0rZ5cAAAAAXNSR0IArs4c6QAAC0RJREFUeF7tndtuJLkOBO3//+g5WOPsy1oFhJCpS9eEnymRSoYoqqq7/f3nz58/X/6pwIsV+BbyF2fXpf0oIOSC8HoFhPz1KXaBQi4Dr1dAyF+fYhco5DLwegWE/PUpdoFCLgOvV0DIX59iFyjkMvB6BYT89Sl2gUIuA69XQMhfn2IXKOQy8HoFhPz1KXaBQi4Dr1dAyF+fYhco5DLwegWE/PUpdoF1yL+/v69RNfn66mgdo/noeunYHTGPEkTXsSO5iQbDtbW/4/kWsYR8B85jH0I+oX0ilpBPCF02TfJmJZ9IhpBPiFU2FfIJQROxhHxC6LJpkrdjlbwdNL04JZc9CjmNhXJAtUriozHTWOjaTvnd8nTlJrEoHNSOJo6CQLVK4qMx01jo2k75FfKvr6+k4tPEURAoWEJOFV3wC1pt8elSqN+2nZDTDI3taD4SL1ZyK/kPPztgowWBnmYU/GOQJy+N2u0FFYsmaWRHE5fARjVN9KM+qAbJemnehJwq9WBHky7k/bsPTZ2QU6WE/LGtoRImJwj1MTxtd3x2hS6OLoTOR6sn9Wu7Mu7dqX6n8mYlpxmyklvJ/2WAXiRoL9u+wHyiX7oPk5Pr9rxRDWxXHh6VUQGT4zbZXEl8dKyQU6UmnrcmST8F2ym/VH4r+Vipv64n/8TNJeRUASE/enFKNhdNsZVcyB9Zof0oha1t194gp9quxG+i6V/XrtBn3UlVTBJC40t8JLAlGy7xm6xXyCcuy4nQydgErLc8go30843nuU/g0cQJOVXKntye/P8KJG1DsuESvwnmx9qVJGjat1JRkyOdjk1iTrSil2pql8RyTINT7copsWglam+QYwke/KIZXduOy/eOzWUlf9htFAQreVauhHxCPyqWlfzclxeOnWa2K+OdZCUfb4aJuoNMaXFCkz0YbWlXkgCTsRRU7bIvQyQ5Sto96lfIw2/r00r0iXYUorZd+8Ir5EL+wyi9q7SBtpKHitqG8Le5Qj4B2+1ifWLbcGqzTqS9anp9u1Jd7abJko1JE3KTDxrzJvmXu6n35MsjXuDgJgCTHpWuQ8gXQHT7lBSOHQDu8CHktxO5ID4hXyDqRVParoSPz2hVvGkj0Zgv4jQKpQ55kky6Evq0gc5HWwT6ZIb6pfNRTRNd6NgddlQ/aifkD0olycTiBx+DTTZmMjbRhW5qqh+1E3Ih/1FgB7xCTrflREImpvxlmiSd+qVJt12hio7trORWciv57B6i1YnOm8zXroC0utO10fno05C2VjQ+2uOP7JKYqc5bKjlNUlsEIedffKCwJZq28yvkE8+/acWidlR8Oh8tEhTUBDYhX/BrVO3E0aOV+qVJb/tNQE3G0vXu2Ji0mNiuTDytoZWXik/n2wFMe1PviJnqXIccOx68CKFjqV0CEU06rYo7YqaxUACT+doVn+o3jLn9bX0aDBWBztduB4R8rDzVheY32XCUDSt52K7QakcTkpw+NJYELCGnmZx48jEx5S/TBBiaTAoWXUcSM41FyGk2Qjt6nCVuEmCE3HblkT0KB4U8AfVUZaP3gyQ+qnNSJGiO6Hp3xLzl4kkXQgUU8uwTgkL+9VW/eAr5GCvaByf6UR8UfFqIrOQTTy92iEUhaoNAAaTxUTu6Dto60fnaJzD1a7uy6WMHdLNSsE4BYyWf2Fq06lBRadIpbG2/p+KbSAl63JrMR3Oe+KBj6z15uzqdAjXxK+T8NxgpqImdkE+8mKLwUrtkIyVJp34TH1byTZdRmkzbFf7lCgq+kAv5IyvJKUABpJs/mU/IQ8hpkm4SmgKTxEzH0pOLxkzzkdzXklg+sienotKkJwK2xyYx07FC3s7axLPpRHx6zNOXMgtkQFNSUJOqmOiMFvFwUicxU79DHzu+NEETl4gv5PyxXaIzhY0WE8oG9SvkExUmETUZmySdjhXyJEMPY6n41HWSJFph6NFK7wc75qM+klMvyWUylrJxfSWnCxFyqlTWwiSbIdlwfHXM8qqnKyzk7H9OWsmzz6cn1TgZS9mwkoc9OT1B6EZqz5dUTwogtUtiSYAWciH/YSBpQ4R84sNO9MKWVDuakLYdrWK0YtGTgfql8yXa07VR7el8Wyo5FUbIedoolEI+1rR+8RTyB6GDn8UTcl4QrOSX9aM0dUJOlbKSX3fpoqkTcqrUJsjbfSGdj/b4dL7kCQRNCb107WgBk/W246P6Ubt6T55AhIOG/S2tgAls1EeiSxui9nrb8VEOqJ2Qhx8FFvJzb6CFfOLFT7uyYfHL/5GZtmzt9VrJJyplAgdNcLttsJL/hZU82dUJqMkGaYNKY6GXPaoLrdCfuNGpptc/J6fJjBYMWwTqI9nUQs4/CkzzIeQHWye6gemmoRuEnlL0FKB2FMr2fEIu5I/sUdionZBTBSaekNApdySJxkKrcXIKWMkP/gh/+/JDwaLAJPPRliOJpb1Z2+ulG5huwii+9k9SJOLTsQlECVhU6CQ+mnSqFY05saOxULsklmM9eTtxCURC3kaIPyER8olLoZBzsPpI/56Rwkvt2jHXP7uSLISOFXIhn9kIHwn5zAL/a5tsJHqZoi0R3ayJX6pV4oO2o8nDBrqO1/Tk0YLhG89kMwg5zxDVmc84aKc+8elKtGAhH8pnJZ+gKtmZyVgaIvWR2FnJaTb23C3syRd8uVnIhZwrED5WTI7gBNTE76mxU0kpGieXVhrGVZU8uX232wshpwhldkJuJf8h6KZHjRnSv0cLuZALeWFX2a5MiEj7ZWqXtETtsRMyVE0/spJXFVgwGT36KUTtEOndgt5f2utI4qMxt8GvV/J20tvzCXn2L8aFvE3kgvmEXMgXYHXXlEIu5HcRuSAaIRfyGKsEotj5fyagTzmoHY2PXpxOaUXXS+3o5bbdz9N81C+epxLXFjpZh5Bn/3yLwkvthHziA1pUVCEXcspKbEePW2pHAxJyIaesxHYUXmpHAxLyvxBymnQK0bE3Z/BbRafi2+E3uTwmYyM2bvr6W7SQAEDqN0lSMpbGJ+RjpbZcPK3ke77mJeRCnhTEn7FJNU7GJoG3/SbzJWMjDWxXuHxJkpKxPMLflm2/yXzJ2EiDU5C3X7ZQAalf+sQlacVOxZwAk4xNtEr8HuvJKWyjxSUAUr+JD5oQIadKZXZC/qCfkGdg0eLU9zJo2WxXxjILeR8/25UJTRMAbVcmhC6bCvmEoG3I2/PRpSR+qY/k2Tm9M9BYkgJDfQzXa7uSfc6CJo72qG2whPzgP8Y6BQeFKLGjVcdKzu9DVFMr+cRbSyHP3vDSE4SecEK+CV5aeWlC6HztC1uygZNY6Omd+LCST/yuYFJhaDLpZqCxUHhplaWbsL2OZD4hF/JHfugGaW/gdtUWciEX8sYxsaMi0GOU2tF106rTrna2KzRDYzs/uzKhn5Dz30qnslJN6XxXtStJ0O2LE6341O5U5W1rSuejoNJTnvqldscqOQ2Q2lEBd9gJ+UPbsOF7uFbyTc/ThVzIaXGesttRoW1XximxXXn4GbYpgoGxkAORFpkI+SJhybTtynvqwkvW+o9NGzZaOBJd6NoSuy0XzyTAZKyQZ72xkD/Qt+NFCAVfyIX8HwWs5A875tTRnxSJUzHbrtCyu8DOSm4lX1LJF7DqlCoQKVBvV6JoHKwCCxQQ8gWiOuVdCgj5XfkwmgUKCPkCUZ3yLgWE/K58GM0CBYR8gahOeZcCQn5XPoxmgQJCvkBUp7xLASG/Kx9Gs0ABIV8gqlPepYCQ35UPo1mggJAvENUp71JAyO/Kh9EsUEDIF4jqlHcpIOR35cNoFigg5AtEdcq7FBDyu/JhNAsUEPIFojrlXQoI+V35MJoFCvwPq/hcxugeTekAAAAASUVORK5CYII="  style="border: 5px solid yellow"> 
+<br>
+<br>
+       
+
+
+<h5 style="color:#086a91;">  Join our NDLI-Club Portal <br>
+using Passkey:- <br> <strong> 3346d113-64d5-4846-97f1-658369cdefd6 </strong></h5>
+
+<h5> <a href="https://club.ndl.iitkgp.ac.in/sign-up" target="_blank">Click Here to enroll </a> </h5>
+ 
+<br>
+  
+
+<!--- testing end-->
+
+
+
+
+<!--- Daya Testing ---->
+
+
+
+
+
+<style>
+a:hover {
+  color: #086a91; 990011;
+</style>
+              
+<center>
+ 
+
+</h5> </div>
+
+<br>
+<!--- testing -->
+
+<!--- testing ends-->
+
+ 
+<!--- Testing ends--->
+
+
+<div align="center">
+  <h3>Library Rules</h3>
+  <ol style="text-align:left; display:inline-block;">
+    <li>Reference books and periodicals must be used within the library premises only.</li>
+    <li>An overdue charge of ₹10/- per book per day will be levied for late returns.</li>
+    <li>Briefcases, handbags, files, umbrellas, and similar items should be placed on the designated shelves outside the library.</li>
+    <li>Mobile phones must be switched off before entering the library.</li>
+    <li>Every member is required to carry their ID card during each visit to the Library Resource Centre (LRC). The ID card is also mandatory for borrowing books.</li>
+    <li>Eating and drinking are strictly prohibited inside the library.</li>
+    <li>Silence must be maintained at all times in the library.</li>
+  </ol>
+</div>
+
+<!---- testing sep 24 ends --->
+ <br>
+<br>
+<img src="/ndli.jpg" width="800" height="600"  style=" border: .1px solid Aqua;" > </a>
+<br>
+
+<a href="https://ndl.iitkgp.ac.in/ndl_cd" target="_blank" > <h6> Click to Access - Recruitment Examinations Question Papers  </a>  </h6>
+ 
+
+<br>
+<br>
+
+
+<h3 style="text-align:center;background:#BFE0EF;border-top:1px solid #053d53;border-bottom:1px solid #053d53;color:#086a91;"><b> KNOWLEDGE SHARING WEBINARS  </h3></b></style>
+
+ 
+<h3 style="color:#053d53;">  Articles <br> </h3>
+<h5>
+<!---<a href=" /daya.html " target="_blank" style="color:#086a91;">  How to Write Dissertation</a> ---> <p>
+<a href=" https://www.makeuseof.com/tag/use-downloaded-gmail-data/ " target="_blank"> How to Download Your Gmail MBOX Data and What to Do With It</a>
+
+<br><br>
+<a href=" https://www.linkedin.com/posts/atul3_excel-ugcPost-7284045723686354944-YtGP" target="_blank"> Guide: Microsoft Excel Advanced  </a>
+
+<br><br>
+<a href=" https://www.makeuseof.com/how-spot-ai-phishing-attacks/ " target="_blank"> AI Phishing Attacks Are Everywhere, and This Is How I Spot Them</a>
+<br><br>
+
+<a href=" https://content.techgig.com/upskilling-at-techgig/tech-mastery-7-skills-to-dominate-in-an-ai-driven-workplace/articleshow/117580752.cms " target="_blank"> Tech mastery: 7 skills to dominate in an AI-driven workplace </a>
+<br><br>
+
+<a href=" https://www.computer.org/publications/tech-news/trends/best-practices-for-backup-and-disaster-recovery
+ " target="_blank" >Best Practices for Backup and Disaster Recovery for Secure Data </a>
+ <br><br>
+<a href="https://www.computer.org/csdl/magazine/ic/2022/02/09721598/1BhyWk6MEak  " target="_blank" > On the Power of Social Networks to Analyze Threatening Trends </a>
+
+<br><br>
+
+<a href="https://content.iospress.com/articles/information-services-and-use/isu799  "target="_blank" > The data you have… Tomorrow’s information business </a>
+<br><br>
+
+<a href="https://www.accenture.com/us-en/insights/artificial-intelligence/ai-maturity-and-transformation "target="_blank" >  The Art of AI Maturity: Advancing from practice to performance </a>
+
+<br><br>
+
+<a href="https://www.computer.org/csdl/magazine/so/2020/04/09055379/1iHr91McoTe " target="_blank"> The Current State of Industrial Practice in Artificial Intelligence Ethics </a> <br><br>
+
+<a href="https://www.computer.org/publications/tech-news/trends/7-ai-trends-to-watch-in-2022" target="_blank">
+ Artificial Intelligence (AI): 7 Trends to Watch in 2022</a><br><br>
+
+
+<a href="https://spectrum-ieee-org.cdn.ampproject.org/c/s/spectrum.ieee.org/amp/ai-guided-robots-are-ready-to-sort-your-recyclables-2657508955" target="_blank" >
+
+AI-Guided Robots Are Ready to Sort Your Recyclables</a>
+ 
+<br><br>
+
+<a href="https://news.mit.edu/2022/robot-pick-place-hidden-objects-0629"target="_blank" >Robot overcomes uncertainty to retrieve buried objects (in a pile)</a>
+ 
+<br> <br>
+<a href="https://content.iospress.com/articles/information-services-and-use/isu210114">
+mHealth wearables and smartphone health tracking apps: A changing privacy landscape</a> <br><br>
+<a href=" https://transmitter.ieee.org/what-is-medicine-4-0"  target="_blank">   What is Medicine 4.0?
+
+</a>
+
+<br><br>
+
+
+<!-----  testing ---- >
+
+<!---- testing sep 24 --->
+
+
+<tr>
+                              <td style="text-align:left;vertical-align:top;font-size:10px">
+                                <table class="m_4797949611385295646col-0" style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#000000;max-width:80%;width:8.33333333%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:40px;min-width:-webkit-calc(8.33333333%);min-width:calc(8.33333333%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="height:5px;background-color:transparent;line-height:5px" class="m_4797949611385295646cell-0">
+                                        <div style="height:5px;font-size:5px"> </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:25%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:120px;min-width:-webkit-calc(25%);min-width:calc(25%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:5px 5px 0px 15px;border-left:5px solid #94e7ea" class="m_4797949611385295646cell-0">
+                                        <div style="display:inline-block;width:100%">
+                                          <div><strong><h4>Pearson CertPREP Products</strong></div>
+                                          <div>CertPREP training labs, CertPREP courseware, and Pearson Video Training.</div></h4>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table class="m_4797949611385295646col-2" style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:16.66666667%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:80px;min-width:-webkit-calc(16.66666667%);min-width:calc(16.66666667%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td class="m_4797949611385295646cell-0" style="background-color:transparent;line-height:0;padding:15px 15px 0px 0px;text-align:center">
+                                        
+                                        <img src="https://ci3.googleusercontent.com/meips/ADKq_NYJPhG465LKwFwBS2gu7KaZP_azdrHb3PdE81sXtsKLLEAIk47U-P24Re6RjNu7aOol9ETTWEVZ-Xous3GmfXcOHYfqZ50_tT0hVOadJF7YFgoxqkVmt0kiOwbDPG-U32ZDa9w6vwFAQ30bH8IxSNRU8TmUrNFM5_mN7fJNDqYPpI2QNLawwedlhgMZbXsXThN--ls88Un-itwF6TNV4WzDGw=s0-d-e1-ft#https://images.learn.pearson.com/EloquaImages/clients/PearsonVUE/%7Be7a5240f-0550-4065-8854-ec13b25e64c7%7D_CertPREP-Logo-wPVUE-900x317.png" style="width:100%;height:auto;max-width:900px" class="CToWUd" data-bit="iit" width="85" height="30">
+                                        
+                                      </td>
+                                    </tr>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:15px 10px 10px 10px">
+                                        <div style="text-align:center;font-family:Arial,Helvetica,sans-serif">
+                                          <div>
+
+                                            
+                                          </div><a href="https://app.learn.pearson.com/e/er?s=2049007180&lid=10938&elqTrackId=4C73EB5FB178D0FB4AB89C60A2733045&elq=419e6d1cff284c2f889e4b71f20a2302&elqaid=8974&elqat=1&elqak=8AF5C1A4B2F4622C023BB28A5CD8B999B9810CC05E67E06BF14026F1A629B44033C2" title="" style="text-decoration:none;vertical-align:middle;word-wrap:break-word;color:#fff;text-align:center;background-color:#94e7ea;padding:10px 5px 10px 5px;border-radius:2px;display:inline-block;max-width:100%;width:auto" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://app.learn.pearson.com/e/er?s%3D2049007180%26lid%3D10938%26elqTrackId%3D4C73EB5FB178D0FB4AB89C60A2733045%26elq%3D419e6d1cff284c2f889e4b71f20a2302%26elqaid%3D8974%26elqat%3D1%26elqak%3D8AF5C1A4B2F4622C023BB28A5CD8B999B9810CC05E67E06BF14026F1A629B44033C2&source=gmail&ust=1725424415220000&usg=AOvVaw3VDqqkivteKfDwruRx3AHE"><span style="background-color:#94e7ea;text-decoration:none"><span><strong style="font-size:12px;font-family:Arial,Helvetica,sans-serif;color:rgb(0,0,0)">Learn more</strong></span></span></a>
+                                          <div>
+                                            
+                                          </div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:25%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:120px;min-width:-webkit-calc(25%);min-width:calc(25%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:5px 20px 10px 15px;border-left:5px solid #ffbb1c" class="m_4797949611385295646cell-0">
+                                        <div style="display:inline-block;width:100%">
+                                          <div><strong><h4>Marketing Toolbox </strong> </div></h4>
+                                          <div>Download resources from our marketing toolbox and and grow your business.</div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:16.66666667%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:80px;min-width:-webkit-calc(16.66666667%);min-width:calc(16.66666667%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td class="m_4797949611385295646cell-0" style="background-color:transparent;line-height:0;padding:0px 0px 0px 0px;text-align:center">
+                                        
+                                        <img src="https://ci3.googleusercontent.com/meips/ADKq_NZl7zcW_n-z7wJzFV6wiS6JTEZD0hw6amA8J8CZwd2gkZ5C0zXXZoH6E5LTrkDqM4ib9o6E1AeV0P9xFLl0OjUqvdBt73Phxo1IOnibBHqww1_S89HITfxVuPWzW2TjC1IoHA-G1FguOXJYJx3oJnOVdNmvYt2WqJJZ-sHc1dx9m0m6KFaUZborMTGmw2aflNYYuOJoFSRbX9OlDnI=s0-d-e1-ft#https://images.learn.pearson.com/EloquaImages/clients/PearsonVUE/%7Bd857fb75-40b6-4b89-8bdf-dfbb0ab80919%7D_toolbox_orange_icon_24.png" style="width:100%;height:auto;max-width:75%" class="CToWUd" data-bit="iit" width="75" height="74">
+                                        
+                                      </td>
+                                    </tr>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:10px 10px 10px 10px">
+                                        <div style="text-align:center;font-family:Arial,Helvetica,sans-serif">
+                                          <div>
+
+                                            
+                                          </div><a href="https://app.learn.pearson.com/e/er?s=2049007180&lid=10937&elqTrackId=E0BCA1B890CC5B867F03B34B875C71CB&elq=419e6d1cff284c2f889e4b71f20a2302&elqaid=8974&elqat=1&elqak=8AF5D4E99519CCF4F3EF8E0B5A4697363D190CC05E67E06BF14026F1A629B44033C2" title="" style="text-decoration:none;vertical-align:middle;word-wrap:break-word;color:#fff;text-align:center;background-color:#ffbb1c;padding:10px 5px 10px 5px;border-radius:2px;display:inline-block;max-width:100%;width:auto" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://app.learn.pearson.com/e/er?s%3D2049007180%26lid%3D10937%26elqTrackId%3DE0BCA1B890CC5B867F03B34B875C71CB%26elq%3D419e6d1cff284c2f889e4b71f20a2302%26elqaid%3D8974%26elqat%3D1%26elqak%3D8AF5D4E99519CCF4F3EF8E0B5A4697363D190CC05E67E06BF14026F1A629B44033C2&source=gmail&ust=1725424415220000&usg=AOvVaw3cn31AK3LgwG5VN2ynGq17"><span style="background-color:#ffbb1c;text-decoration:none"><span><strong style="font-size:12px;font-family:Arial,Helvetica,sans-serif;color:rgb(0,0,0)">Learn more<span></span></strong></span></span></a>
+                                          <div>
+                                            
+                                          </div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:8.33333333%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:40px;min-width:-webkit-calc(8.33333333%);min-width:calc(8.33333333%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="height:5px;background-color:transparent;line-height:5px" class="m_4797949611385295646cell-0">
+                                        <div style="height:5px;font-size:5px"> </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </td>
+                            </tr>
+
+
+<td style="text-align:left;vertical-align:top;font-size:0px">
+                                <table class="m_4797949611385295646col-0" style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:8.33333333%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:40px;min-width:-webkit-calc(8.33333333%);min-width:calc(8.33333333%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="height:5px;background-color:transparent;line-height:5px" class="m_4797949611385295646cell-0">
+                                        <div style="height:5px;font-size:5px"> </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:25%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:120px;min-width:-webkit-calc(25%);min-width:calc(25%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:5px 0px 5px 10px;border-left:5px solid #003057" class="m_4797949611385295646cell-0">
+                                        <div style="display:inline-block;width:100%">
+                                          <div><strong><h4>Our blog</strong></div></h4>
+                                          <div>Discover new industry insights and trends, access timely information, and peruse useful articles.</div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table class="m_4797949611385295646col-2" style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:16.66666667%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:80px;min-width:-webkit-calc(16.66666667%);min-width:calc(16.66666667%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td class="m_4797949611385295646cell-0" style="background-color:transparent;line-height:0;padding:10px 15px 10px 10px;text-align:center">
+                                        
+                                        <img src="https://ci3.googleusercontent.com/meips/ADKq_NZdPOajY3Dkmd1AgYF1qh2TbryXa5YjAZAtXBj2YxAgO0QwJOL2PqjaA0VMKtOxUme_5WejtlxyVwerxP-mR5UuizhIP7nV0g7__eFPlghTxYpsmnBFKIDiqIWYbcXg3N43bvzzo9LZlqtZE30QgiFgvGfOeU35imbtie6l6Yhwz3pOJILSTRHk0Q5c0bdyfkLadPM1yMgpEnPgqkHvaQ2YH8I=s0-d-e1-ft#https://images.learn.pearson.com/EloquaImages/clients/PearsonVUE/%7B7324c570-ae63-42f4-b5f1-07e70994977d%7D_logo-mindhubPRO-logo-280x137.jpg" style="width:100%;height:auto;max-width:280px" class="CToWUd" data-bit="iit" width="75" height="37">
+                                        
+                                      </td>
+                                    </tr>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:15px 10px 10px 10px">
+                                        <div style="text-align:center;font-family:Arial,Helvetica,sans-serif">
+                                          <div>
+
+                                            
+                                          </div><a href="https://app.learn.pearson.com/e/er?s=2049007180&lid=10368&elqTrackId=144832FCEF289D840DC7675BB3919838&elq=419e6d1cff284c2f889e4b71f20a2302&elqaid=8974&elqat=1&elqak=8AF5700181F1DE1448DEA701D4ACF09DD2450CC05E67E06BF14026F1A629B44033C2" title="" style="text-decoration:none;vertical-align:middle;word-wrap:break-word;color:#fff;text-align:center;background-color:#003057;padding:10px 5px 10px 5px;border-radius:2px;display:inline-block;max-width:100%;width:auto" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://app.learn.pearson.com/e/er?s%3D2049007180%26lid%3D10368%26elqTrackId%3D144832FCEF289D840DC7675BB3919838%26elq%3D419e6d1cff284c2f889e4b71f20a2302%26elqaid%3D8974%26elqat%3D1%26elqak%3D8AF5700181F1DE1448DEA701D4ACF09DD2450CC05E67E06BF14026F1A629B44033C2&source=gmail&ust=1725424415220000&usg=AOvVaw32pJzZOeU-wl5iOeQYLWsv"><span style="background-color:#003057;text-decoration:none"><span><strong style="color:rgb(255,255,255);font-family:Arial,Helvetica,sans-serif;font-size:12px">Learn more</strong></span></span></a>
+                                          <div>
+                                            
+                                          </div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:25%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:120px;min-width:-webkit-calc(25%);min-width:calc(25%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:5px 10px 0px 15px;border-left:5px solid #94e7ea" class="m_4797949611385295646cell-0">
+                                        <div style="display:inline-block;width:100%">
+                                          <div><strong><h4>CertPREP Exam </strong></div>
+                                          <div><strong>Pass Pledge</strong></div> </h4>
+                                          <div>We give you another opportunity to take the vendor exam for free, if you fail the exam previously. (T&Cs apply, please see website for full details)</div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:16.66666667%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:80px;min-width:-webkit-calc(16.66666667%);min-width:calc(16.66666667%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td class="m_4797949611385295646cell-0" style="background-color:transparent;line-height:0;padding:10px 0px 0px 0px;text-align:center">
+                                        
+                                        <img src="https://ci3.googleusercontent.com/meips/ADKq_NYEquuuutjKkZSOJCttZbmNQY9iU2VItHj0zrPqN_3Jz8OJpFrYivO5LCYqWeqilfcFE3YSvfy4GnU5povW5kPoxxfDByg446LeQmBFDGFpM2ctUEc09jzciYP6GQzbIWa0RFYTwNy5cjFSsXza6KrURLERD6pAG6GoZPQdPrB_gQ6wsWGLiIHaU-IaY6BR4Nh3cZ-oo70=s0-d-e1-ft#https://images.learn.pearson.com/EloquaImages/clients/PearsonVUE/%7B69017ac0-6bce-43d5-8e32-702929fe98c2%7D_Pass_pledge_logo.png" style="width:100%;height:auto;max-width:90%" class="CToWUd" data-bit="iit" width="90" height="70">
+                                        
+                                      </td>
+                                    </tr>
+                                    <tr>
+                                      <td style="background-color:transparent;line-height:18px;padding:10px 10px 10px 10px">
+                                        <div style="text-align:center;font-family:Arial,Helvetica,sans-serif">
+                                          <div>
+
+                                            
+                                          </div><a href="https://app.learn.pearson.com/e/er?s=2049007180&lid=10367&elqTrackId=087AFFFBF484072077896B1A736C4A2A&elq=419e6d1cff284c2f889e4b71f20a2302&elqaid=8974&elqat=1&elqak=8AF58ACF322A1C918AFF0789F421B128A2220CC05E67E06BF14026F1A629B44033C2" title="" style="text-decoration:none;vertical-align:middle;word-wrap:break-word;color:#fff;text-align:center;background-color:#94e7ea;padding:10px 5px 10px 5px;border-radius:2px;display:inline-block;max-width:100%;width:auto" target="_blank" data-saferedirecturl="https://www.google.com/url?q=https://app.learn.pearson.com/e/er?s%3D2049007180%26lid%3D10367%26elqTrackId%3D087AFFFBF484072077896B1A736C4A2A%26elq%3D419e6d1cff284c2f889e4b71f20a2302%26elqaid%3D8974%26elqat%3D1%26elqak%3D8AF58ACF322A1C918AFF0789F421B128A2220CC05E67E06BF14026F1A629B44033C2&source=gmail&ust=1725424415220000&usg=AOvVaw1PI_fsuqHqo3u2s4cDFwQk"><span style="background-color:#94e7ea;text-decoration:none"><span><strong style="font-size:12px;font-family:Arial,Helvetica,sans-serif;color:rgb(0,0,0)">Learn more<span></span></strong></span></span></a>
+                                          <div>
+                                            
+                                          </div>
+                                        </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                                
+                                <table style="vertical-align:top;display:inline-table;background:transparent;table-layout:fixed;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#000000;max-width:100%;width:8.33333333%;width:-webkit-calc(230400px - 48000%);width:calc(230400px - 48000%);min-width:40px;min-width:-webkit-calc(8.33333333%);min-width:calc(8.33333333%)" role="presentation" cellspacing="0" cellpadding="0">
+                                  <tbody>
+                                    <tr>
+                                      <td style="height:5px;background-color:transparent;line-height:5px" class="m_4797949611385295646cell-0">
+                                        <div style="height:5px;font-size:5px"> </div>
+                                      </td>
+                                    </tr>
+                                  </tbody>
+                                </table>
+                              </td>
+
+
+OPACUserCSS 
+
+ 
+/*Removes the cart icon, label, menu, and the links in the OPAC search results and bib records*/
+.addtocart, #carticon, #cartlabel, #cartmenulink {
+	display: none;
+}
+
+    
+a:link, a:visited {
+  background-color: transparent;
+  color: #053d53; 
+  border: 0px #00ffff;
+  padding: 1px 2px;
+  text-align: center;
+  text-decoration: bold;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: transparent;
+  color:#053d53;  
+text-decoration: underline overline;
+text-decoration-thickness:60%; 
+}
+
+img {
+  
+  object-fit: cover;
+}
+
+
+#opaccredits {
+background: #053d53;
+}
+
+ 
+
+.mastheadsearch {
+background:linear-gradient(to bottom,#053D53 38%,#053D53 100%) !important;
+    color: aqua; 053d53 !important;
+    -webkit-border-radius: 7px;
+    padding: .8em;
+    margin: .5em 0;
+
+border: 1px solid;
+  padding: 5px;
+  box-shadow: 1px 1px #0086b3;
+  margin: 1.5px;
+}
+
+#opacheader {
+background:#053D53; 
+}
+
+#header-region, .navbar-inverse .navbar-inner {
+background: #053D53; 
+}
+.navbar-inverse .divider-vertical {
+border-left-color: #053D53; ! line color :#053d53;
+border-right-color: #053D53;
+}
+.cartlabel, .listslabel {
+color: #053D53;
+}
+
+#members a {
+color: orange;
+}
+#members a.logout {
+color:red;
+}
+
+
+/* -Home- Changes background of the news area (makes it easier to read) */
+#area-news, #area-pending {
+    background-color: #E0ECF8;
+}
+
+        
+.shrink {  
+    padding-top: 0;  
+    padding-bottom: 0;  
+    background-color: #0099cc; 053d53; 
+}  
+ 
+     
+html, body, {
+    position:fixed;
+    top:0;
+    bottom:0;
+    left:0;
+    right:0;
+}
+
+   html, body {
+            height: 100%;
+            margin: 0;
+        }
+        .sticky_ftr{
+            min-height: 100%;
+            margin-bottom: -10px;
+        }
+        .ftr_height{
+            height: 50px;
+        }
+
+
+
+<!--- testing-->
+/* ------------------------------------
+ TO MAKE LOGIN, LISTS, etc. PAGES RESPONSIVE
+ BECAUSE THE MOBILE STYLES DO NOT APPEAR */
+@media all and (max-width: 700px) {
+ 
+    body#opac-login-page, body#opac-login-page #doc3, body#opac-login-page #container {
+        max-width: 43.75em;
+        min-width: 1em;
+    }
+ 
+    form#auth fieldset.brief {
+        max-width: 18em;
+        min-width: 1em;
+        border-radius: 5px;
+    }
+ 
+    form#auth, div#opac-auth, #nologininstructions, #opac-auth, #userauth {
+        max-width: 43.75em;
+        min-width: 1em;
+        width: auto;
+    }
+ 
+    #headerLibrary {
+        text-align: center;
+    }
+ 
+    body#opac-login-page form#searchform {
+        border-radius: 5px;
+    }
+ 
+    #opac-auth h3 {
+        padding-top: 0.8em;
+    }
+ 
+    input#userid, input#password {
+        max-width: 11em;
+        min-width: 1em;
+    }
+ 
+/* some styles for just the login page */
+ 
+    body#opac-login-page form#searchform, body#opac-login-page div#top-bar {
+        display: none;
+    }
+ 
+    body#opac-login-page #header-wrapper {
+        margin-top: -32px;
+        margin-bottom: -10px;
+    }
+ 
+    div.buttonLink {
+        max-width: 11em;
+        margin: 0.2em auto;
+        border: 1px solid #CCC;
+        border-radius: 5px;
+        background-color: #E8ECF0;
+        text-align: center;
+    }
+ 
+}
+/* ------ END OF STYLES FOR < 700px ------ */
+
+
+OPACUserJS /**Autocomplete Search**/
+$(document).ready(function(){
+	$("#translControl1").autocomplete({
+        source: function(request, response) {
+            $.ajax({
+                url: "https://en.wikipedia.org/w/api.php",
+                dataType: "jsonp",
+                data: {
+                    'action': "opensearch",
+                    'format': "json",
+                    'search': request.term
+                },
+                success: function(data) {
+                    response(data[1]);
+                }
+            });
+        },
+        open: function() {
+            $('.ui-autocomplete');
+       }
+    });
+});
+
+
+
+ 
+$("select[name='idx']").append("<option value='bc'>Accession No.</option>");
+
+
+<!--- testing-->
+
+
+<!--- testing ends-->
+
+
+ opaccredits 
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <center>
+ 
+ 
+ <br>    
+
+<img src="/dayanagaraj.jpg" width="1080" height="250"></a>
+ 
+   
+
+
+<!---  <span style="color: white;">   Near Infosys | Opp. Power Grid | No. 43/1 | Panchayath Jangar No. 568| <br> Maidanahalli | Yelwal | MYSURU |KARNATAKA-571130 | INDIA  </a> </span> </style>
+ <br>
+
+
+<!--- testing -->
+
+
+ 
+<br> 
+       
+<h5 style="color: white">MSB | © 2020 | All Rights Reserved    
+</h5>    </a> 
+<H5 style="color: white;">  </H5 STYLE>
+ <h6 style="color: white;"> Designed & Maintained By |    Mysore Royal Academy Library  & IT Dept. 
+<br>  </h6>
+<h6 style="color: white;"> Registered on ILA (Indian Library Association) REG.No. SL-16201
+<br>  </h6>
+</style> </h6>
+ 
+<!---   <h6 style="color: #053d53;"> Dayananda D | +91 9880048250 | dayananda5062@gmail.com </h6></a> --->  
+ <br>
+<style>
+
+
+
+#myBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 14px;
+  border: 2px;
+  outline: 2px;
+  background-color:transparent;
+  color: aqua;  
+  cursor: pointer;
+  padding: 0px;
+  border-radius: 0px;
+}
+
+#myBtn:hover {
+  background-color:none;
+}
+</style>
+</head>
+<body>
+
+<button onclick="topFunction()" id="myBtn" title="Go to top"><i class="fa fa-arrow-circle-up" style="font-size:36px"></i></button>
+ 
+ 
+<script>
+// Get the button
+let mybutton = document.getElementById("myBtn");
+
+// When the user scrolls down 20px from the top of the document, show the button
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+  if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    mybutton.style.display = "block";
+  } else {
+    mybutton.style.display = "none";
+  }
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+
+</body>
+
+
+
+<!--back to top button-->            
+
+
+
+
+
+ 
+<style>
+* {
+  box-sizing: border-box;
+}
+ 
+html {
+  font-family: "Lucida Sans", sans-serif;
+}
+  
+
+.menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+ 
+  
+ 
+
+/* For mobile phones: */
+[class*="col-"] {
+  width: 100%;
+}
+
+@media only screen and (min-width: 600px) {
+  /* For tablets: */
+  .col-s-1 {width: 8.33%;}
+  .col-s-2 {width: 16.66%;}
+  .col-s-3 {width: 25%;}
+  .col-s-4 {width: 33.33%;}
+  .col-s-5 {width: 41.66%;}
+  .col-s-6 {width: 50%;}
+  .col-s-7 {width: 58.33%;}
+  .col-s-8 {width: 66.66%;}
+  .col-s-9 {width: 75%;}
+  .col-s-10 {width: 83.33%;}
+  .col-s-11 {width: 91.66%;}
+  .col-s-12 {width: 100%;}
+}
+@media only screen and (min-width: 768px) {
+  /* For desktop: */
+  .col-1 {width: 8.33%;}
+  .col-2 {width: 16.66%;}
+  .col-3 {width: 25%;}
+  .col-4 {width: 33.33%;}
+  .col-5 {width: 41.66%;}
+  .col-6 {width: 50%;}
+  .col-7 {width: 58.33%;}
+  .col-8 {width: 66.66%;}
+  .col-9 {width: 75%;}
+  .col-10 {width: 83.33%;}
+  .col-11 {width: 91.66%;}
+  .col-12 {width: 100%;}
+}
+</style>
+</head>
+  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  background-color: #053d53;
+}
+
+@media only screen and (max-width: 600px) {
+  body {
+    background-color: #053d53;
+  }
+}
+</style>
+ 
+
+<!-----testing august 24---->
+
+
+
+
+ 
+
+ <!---- testing august--->
+
